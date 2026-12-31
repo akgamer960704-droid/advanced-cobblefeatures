@@ -125,7 +125,7 @@ public final class CobblemonClientBridge {
                 String[] parts = path.split("/");
                 if (parts.length >= 4) {
                     String folder = parts[3];
-                    String speciesPath = folder.replaceFirst("^\d+_", "");
+                    String speciesPath = folder.replaceFirst("^\\d+_", "");
                     if (!speciesPath.isBlank()) {
                         ResourceLocation spId = ResourceLocation.fromNamespaceAndPath(pathLoc.getNamespace(), speciesPath);
                         // Prefer non-vanilla cobblemon pack if overridden/added by an addon
